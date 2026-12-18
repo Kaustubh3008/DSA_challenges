@@ -212,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1174-immediate-food-delivery-ii](https://github.com/Kaustubh3008/DSA_challenges/tree/master/1174-immediate-food-delivery-ii) |
 | [1211-queries-quality-and-percentage](https://github.com/Kaustubh3008/DSA_challenges/tree/master/1211-queries-quality-and-percentage) |
 | [1251-average-selling-price](https://github.com/Kaustubh3008/DSA_challenges/tree/master/1251-average-selling-price) |
+| [1341-movie-rating](https://github.com/Kaustubh3008/DSA_challenges/tree/master/1341-movie-rating) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/Kaustubh3008/DSA_challenges/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1633-percentage-of-users-attended-a-contest](https://github.com/Kaustubh3008/DSA_challenges/tree/master/1633-percentage-of-users-attended-a-contest) |
 | [1661-average-time-of-process-per-machine](https://github.com/Kaustubh3008/DSA_challenges/tree/master/1661-average-time-of-process-per-machine) |
