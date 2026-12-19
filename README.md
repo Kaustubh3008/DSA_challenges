@@ -220,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1327-list-the-products-ordered-in-a-period](https://github.com/Kaustubh3008/DSA_challenges/tree/master/1327-list-the-products-ordered-in-a-period) |
 | [1341-movie-rating](https://github.com/Kaustubh3008/DSA_challenges/tree/master/1341-movie-rating) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/Kaustubh3008/DSA_challenges/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
+| [1517-find-users-with-valid-e-mails](https://github.com/Kaustubh3008/DSA_challenges/tree/master/1517-find-users-with-valid-e-mails) |
 | [1633-percentage-of-users-attended-a-contest](https://github.com/Kaustubh3008/DSA_challenges/tree/master/1633-percentage-of-users-attended-a-contest) |
 | [1661-average-time-of-process-per-machine](https://github.com/Kaustubh3008/DSA_challenges/tree/master/1661-average-time-of-process-per-machine) |
 | [1667-fix-names-in-a-table](https://github.com/Kaustubh3008/DSA_challenges/tree/master/1667-fix-names-in-a-table) |
