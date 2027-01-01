@@ -1,5 +1,5 @@
 SELECT P.project_id, 
-ROUND(SUM(E.experience_years)/COUNT(P.employee_id),2) AS average_years 
+ROUND(AVG(E.experience_years ),2) AS average_years 
 FROM Project P
 LEFT JOIN Employee E
 ON P.employee_id  = E.employee_id 
